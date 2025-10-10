@@ -58,4 +58,18 @@ const pizza = 'tasty';
 let access = pizza
 pizza === 'tasty' ? console.log('yum') : console.log('yuck');
 
+// Exercise 10.1:
+const localLangConfig = 'ar';
+const lang = localLangConfig || 'en';
+console.log(lang);
 
+// Exercise 10.2:
+const savedUserTheme = 'dark';
+const theme = savedUserTheme || 'light';
+console.log(theme);
+
+// Exercise 11:
+const adventurer = {
+  name: 'Alice',
+};
+console.log(adventurer.cat?.age);
