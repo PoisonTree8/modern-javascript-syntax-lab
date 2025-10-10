@@ -38,3 +38,24 @@ myCar.model = "civic";
 
 console.log(anotherCar);
 console.log(myCar);
+
+// Exercise 6:
+const propertyName = "username";
+const userProfile = {};
+
+userProfile[propertyName] = "PoisonTree";
+
+console.log(userProfile);
+
+// Exercise 8:
+function animal(noun = "cat", adjective = "orange") {
+console.log(`the ${noun} is ${adjective}`);
+}
+animal("cat", "black");
+
+// Exercise 9:
+const pizza = 'tasty';
+let access = pizza
+pizza === 'tasty' ? console.log('yum') : console.log('yuck');
+
+
